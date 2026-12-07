@@ -1,0 +1,11 @@
+[package]
+name = "arxiv-paper-md"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+flate2 = "1.1"
+regex = "1.11"
+serde_json = "1"
+tar = "0.4"
+unicode-normalization = "0.1"

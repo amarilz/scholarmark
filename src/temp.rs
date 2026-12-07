@@ -23,7 +23,7 @@ impl TemporaryDirectory {
         let stamp = SystemTime::now().duration_since(UNIX_EPOCH)?.as_nanos();
         for attempt in 0..10 {
             let path = parent.join(format!(
-                "arxiv-paper-md-{}-{stamp}-{attempt}",
+                "scholarmark-{}-{stamp}-{attempt}",
                 std::process::id()
             ));
             match fs::create_dir(&path) {

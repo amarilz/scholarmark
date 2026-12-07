@@ -18,8 +18,8 @@ dependencies = [
 ]
 
 [[package]]
-name = "arxiv-paper-md"
-version = "0.1.0"
+name = "scholarmark"
+version = "0.1.1"
 dependencies = [
  "flate2",
  "regex",

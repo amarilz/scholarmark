@@ -26,7 +26,7 @@ pub(crate) fn parse_arguments() -> AppResult<Arguments> {
             }
             "--help" | "-h" => {
                 println!(
-                    "Usage: arxiv-paper-md [--archive FILE.tar.gz | --source FILE.tex] \
+                    "Usage: scholarmark [--archive FILE.tar.gz | --source FILE.tex] \
                      [--output-root DIR] [--bibliography FILE.bbl]"
                 );
                 std::process::exit(0);
